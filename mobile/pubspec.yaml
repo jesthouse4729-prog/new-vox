@@ -1,0 +1,46 @@
+name: voice_club
+description: Group voice chat app (Clubhouse / Hiya style) built with Flutter + Agora + Socket.io.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  # 3.6+ required for Color.withValues() and the record/tuple syntax used above.
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- State management ---
+  provider: ^6.1.2
+
+  # --- Networking & realtime ---
+  http: ^1.2.2
+  socket_io_client: ^2.0.3+1
+
+  # --- Voice (Agora RTC) ---
+  # To use LiveKit instead, swap this for: livekit_client: ^2.2.0
+  # and reimplement lib/services/agora_service.dart against its API.
+  agora_rtc_engine: ^6.3.2
+
+  # --- Storage / session ---
+  shared_preferences: ^2.3.2
+
+  # --- UI: animation, media, fonts ---
+  lottie: ^3.1.2
+  cached_network_image: ^3.4.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/lottie/
+    - assets/sfx/
+    - assets/themes/

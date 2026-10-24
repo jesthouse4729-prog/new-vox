@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+
+# Secrets — never commit real keys
+lib/core/config/env.g.dart
+android/key.properties
+*.jks
+*.keystore
+ios/Runner/GoogleService-Info.plist
+
+# Platform noise
+**/Pods/
+**/.gradle/

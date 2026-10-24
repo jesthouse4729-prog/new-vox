@@ -1,0 +1,7 @@
+node_modules/
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins*
+mobile/local.properties
+*.log
+.env
